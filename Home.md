@@ -20,3 +20,7 @@ Essas bibliotecas (em azul) permitem executar a aplicação. Recomenda-se a inst
 * Pode utilizar um código-fonte com diversas linhas (o código não precisa está em uma linha somente), 
 * Gera os arquivos JSON e as tabelas (na interface-gráfica) durante sua execução,
 * E o mais importante: FOI FEITO COM ❤.
+
+### documentação completa acesse o [Wiki](https://github.com/murielsouza/scanner-lexico-de-codigo/wiki/scanner-lexico-document):
+
+[![Wiki documentacao](https://img.shields.io/badge/documenta%C3%A7%C3%A3o%20completa%3A-CLIQUE%20AQUI-success?style=for-the-badge&logo=appveyor.svg)](https://github.com/murielsouza/scanner-lexico-de-codigo/wiki/scanner-lexico-document)
