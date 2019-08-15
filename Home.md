@@ -1,6 +1,6 @@
 Welcome to the scanner-lexico-de-codigo wiki!
 
-## Feito com ❤ por [murielsouza](https://github.com/murielsouza/), [ViniciusCavichioli](https://github.com/ViniciusCavichioli/) e [José Henrique](https://github.com/jhcb007/) para:
+### Feito com ❤ por [murielsouza](https://github.com/murielsouza/), [ViniciusCavichioli](https://github.com/ViniciusCavichioli/) e [José Henrique](https://github.com/jhcb007/) para:
 
    * Disciplina: [0715 - Compiladores / 2019.2](http://ulbra-to.br/cursos/Ciencia-da-Computacao/2019/2/turmas/0715) 
    * Professor: [Msc. Jackson Gomes](https://github.com/jacksongomesbr)
@@ -12,7 +12,7 @@ Essas bibliotecas (em azul) permitem executar a aplicação. Recomenda-se a inst
 [![GSON 2.8.0](https://img.shields.io/badge/GSON-v.2.8.0-blue.svg)](https://mvnrepository.com/artifact/com.google.code.gson/gson/2.8.0)
 
 **Por que usar esse repositório?**
-### Vantagens
+#### Vantagens
 
 * É Simples e funcional,
 * Tem interface gráfica,
