@@ -133,20 +133,20 @@ public void imprimirSaida(ArrayList<String> tokens, ArrayList<String> simbolos, 
     }
 ```
 ### funcionamento
-Com a ferramenta em execução, selecione um arquivo com [código-fonte](https://github.com/murielsouza/scanner-lexico-de-codigo/tree/master/scannerLexicoCompiladores/src/exemplos)(exemplos de arquivo no link ao lado). Por exemplo:
+Com a ferramenta em execução, selecione um arquivo com [código-fonte] (https://github.com/murielsouza/scanner-lexico-de-codigo/tree/master/scannerLexicoCompiladores/src/exemplos)(exemplos de arquivo no link ao lado). Por exemplo:
 
-[Entrada] File1.py:
+1. [Entrada] _File.py_:
 
-      while i < 100 do i = i + j;
+      > while i < 100 do i = i + j;
 
-[Processamento]
+2. [Processamento]
 
 
 ![processando código](https://github.com/murielsouza/scanner-lexico-de-codigo/blob/master/scannerLexicoCompiladores/exemplos/gears%20gif.gif)
 
-[Saída] file.json:
+3. [Saída] _file.json_:
 
-Tabela de Tokens
+**Tabela de Tokens**
 
 |     Token      |        Identificação        | Tamanho |       Posição        |    
 |----------------|-----------------------------|---------|----------------------|
@@ -162,7 +162,7 @@ Tabela de Tokens
 |j               |[identificador, 3]           |1        |(0,25)                |
 |;               |terminador                   |1        |(0,27)                |
 
-Tabela de Símbolos:
+**Tabela de Símbolos**
 
 |  Índice  |      Símbolo      |
 |----------|-------------------|
