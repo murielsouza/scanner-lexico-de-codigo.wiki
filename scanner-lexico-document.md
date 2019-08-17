@@ -133,7 +133,7 @@ public void imprimirSaida(ArrayList<String> tokens, ArrayList<String> simbolos, 
     }
 ```
 ### funcionamento
-Com a ferramenta em execução, selecione um arquivo com [código-fonte] (https://github.com/murielsouza/scanner-lexico-de-codigo/tree/master/scannerLexicoCompiladores/src/exemplos)(exemplos de arquivo no link ao lado). Por exemplo:
+Com a ferramenta em execução, selecione um arquivo com [código-fonte](https://github.com/murielsouza/scanner-lexico-de-codigo/tree/master/scannerLexicoCompiladores/src/exemplos) (exemplos de arquivo no link ao lado). Por exemplo:
 
 1. [Entrada] _File.py_:
 
